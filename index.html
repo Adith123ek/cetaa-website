@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CETAA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>CETAA</h2>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="renovation.html">Renovation</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+<img
+src="https://th-i.thgim.com/public/life-and-style/a0drtv/article24472322.ece/alternates/LANDSCAPE_1200/20tvmCET"
+class="hero-img"
+alt="CET Campus">
+
+<div class="hero-content">
+
+<h1>College of Engineering Trivandrum Alumni Association</h1>
+
+<p>
+Connecting Generations • Inspiring Excellence • Building the Future
+</p>
+
+<a href="donate.html" class="btn">
+Support Diamond Jubilee Hall
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>About CETAA</h2>
+
+<p>
+The College of Engineering Trivandrum Alumni Association (CETAA)
+is the official global network of CET alumni. CETAA connects
+graduates worldwide through networking, mentoring, scholarships,
+and community initiatives.
+</p>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+<h3 class="counter" data-target="15000">0</h3>
+<p>Life Members</p>
+</div>
+
+<div class="card">
+<h3>50+</h3>
+<p>Global Chapters</p>
+</div>
+
+<div class="card">
+<h3>1000+</h3>
+<p>Students Supported</p>
+</div>
+
+</section>
+
+<section class="section" id="community">
+
+<h2>Our Alumni Community</h2>
+
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTto6nwpjPHth0EWjRB6jVHS11G5KgGs7hcVXq-cCvWJg&s=10"
+class="alumni-img"
+alt="Alumni Group">
+
+<p>
+CET alumni are leaders, innovators, entrepreneurs,
+academicians and public servants across the world.
+</p>
+
+</section>
+
+<section class="section" id="programs">
+
+<h2>Our Initiatives</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>CARE</h3>
+<p>Scholarship support for deserving students.</p>
+</div>
+
+<div class="card">
+<h3>HOPE Plus</h3>
+<p>Educational and mentoring assistance.</p>
+</div>
+
+<div class="card">
+<h3>Mentorship</h3>
+<p>Connecting students with accomplished alumni.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Preserve Our Heritage</h2>
+
+<p>
+Support the Diamond Jubilee Hall Renovation Project
+and strengthen the future of CET.
+</p>
+
+<a href="renovation.html" class="btn">
+Learn More
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 CETAA</p>
+</footer>
+
+<script>
+const counters=document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+const update=()=>{
+const target=+counter.getAttribute("data-target");
+const current=+counter.innerText;
+const increment=target/100;
+
+if(current<target){
+counter.innerText=Math.ceil(current+increment);
+setTimeout(update,20);
+}else{
+counter.innerText=target;
+}
+};
+update();
+});
+</script>
+
+</body>
+</html>
